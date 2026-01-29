@@ -1,0 +1,203 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Merriweather", sans-serif;
+    line-height: 1.5;
+    background-color: rgb(19, 0, 35);
+}
+
+/* navigacia */
+
+h1 {
+  font-family: "Merriweather", sans-serif;
+  color: rgb(255, 255, 255);
+}
+.header {
+  background-color: rgb(19, 0, 35);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+}
+
+/* NAVIGACIA */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* LINKEBI */
+.nav a {
+  display: flex; /* makes align-items work */
+  align-items: center; /* vertical center */
+  justify-content: center; /* horizontal center */
+  padding: 10px 16px;
+  color: white;
+  text-decoration: none;
+  font-family: "Merriweather", sans-serif;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 10px 5%;
+  }
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  .nav a {
+    justify-content: flex-center;
+    padding: 8px 12px;
+  }
+}
+
+.nav a:hover {
+  color: rgb(0, 183, 255);
+  cursor: pointer;
+}
+/* navigacia */
+
+/* main */
+main .photo {
+  max-width: 100%;
+  display: block;
+}
+
+/* main */
+
+/* forma */
+
+.hero-contact {
+  position: relative; /* anchor */
+}
+
+.hero-contact .photo {
+  width: 100%;
+  display: block;
+}
+
+/* FORM POSITION */
+.form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+.yuti {
+  background: rgba(0, 0, 0, 0.65);
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form label {
+  font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-family: "Merriweather", sans-serif;
+}
+
+.contact-form button {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: rgb(0, 183, 255);
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: rgb(0, 140, 200);
+}
+
+/* forma */
+
+/* footer */
+hr {
+  position: relative;
+  border: none;
+  height: 1px;
+  background-color: #25006a;
+  margin: 20px 0;
+  align-items: center;
+}
+.footer {
+ display: flex;
+  grid-auto-flow: row; /* pirveli avsebs columnebs */
+  gap: 10%;
+  justify-content: center;
+  margin-bottom: 5%;
+}
+.footer .dasasruli {
+  background-color: rgb(19, 0, 35);
+  color: #ffffff;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 10px;
+}
+
+.footer .dasasruli div i {
+  color: rgb(255, 255, 255);
+  margin: 5% 10%;
+  font-size: 200%;
+}
+
+footer .cxrili {
+  background-color: rgb(19, 0, 35);
+  color: #ffffff;
+  padding: 20px 0;
+  text-align: center;
+
+}
+td,
+th {
+  padding: 10px 20px;
+  text-align: left;
+  font-size: 10px;
+}
+.footer .cxrili a{
+  color: #ffffff;
+  text-decoration: none;
+}
+.footer .cxrili td:hover a {
+  color: rgb(0, 183, 255);
+}
+
+.End{
+  width: 80%;
+  margin: auto;
+}
+.Ending {
+  color: #ffffff;
+  text-align: center;
+  font-size: 12px;
+}
+.Ending .End2{
+  margin-top: 2%;
+  margin-bottom: 2%;
+}
+/* footer */
